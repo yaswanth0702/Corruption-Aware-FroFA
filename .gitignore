@@ -1,0 +1,10 @@
+data/
+feature_cache/
+cache/
+*.joblib
+*.npz
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
